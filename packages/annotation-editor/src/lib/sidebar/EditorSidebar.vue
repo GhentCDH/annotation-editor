@@ -1,7 +1,7 @@
 <template>
   <div
     data-testid="editor-sidebar"
-    class="-m-4 relative min-h-[calc(100%+2rem)]"
+    class="-m-4 relative h-[calc(100%+2rem)] flex flex-col"
   >
     <div
       role="separator"
