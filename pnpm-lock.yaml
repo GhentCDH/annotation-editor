@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
       axios:
         specifier: ^1.21.1
         version: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -189,8 +189,8 @@ importers:
         specifier: workspace:*
         version: link:packages/annotation-ui
       '@ghentcdh/crouton-vue':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -318,11 +318,11 @@ importers:
         specifier: ^1.3.1
         version: 1.3.1
       '@ghentcdh/crouton-api':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -343,8 +343,8 @@ importers:
         specifier: ^1.3.1
         version: 1.3.1
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -379,11 +379,11 @@ importers:
         specifier: workspace:*
         version: link:../annotation-ui
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@ghentcdh/crouton-vue':
-        specifier: 0.2.0-rc.6
-        version: 0.2.0-rc.6(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
+        specifier: 0.2.0-rc.8
+        version: 0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -1229,8 +1229,8 @@ packages:
   '@ghentcdh/annotated-text@1.3.1':
     resolution: {integrity: sha512-RBPcu46TCg1wSkM77NyLzOIbaktwGHVfvQNaCF9xAIraDUUJtWnP1GmgopLmXSpEitZP0tqSCz+dWxwaLIACWg==}
 
-  '@ghentcdh/crouton-api@0.2.0-rc.6':
-    resolution: {integrity: sha512-E0u50NxTjy2WFqvpGLrWfiuYATi9iCgODTkLaQDZ4T/lj+1pmurT8s4ab3YUb56Hw5Tsqloww4H/CR0T2FvAWw==}
+  '@ghentcdh/crouton-api@0.2.0-rc.8':
+    resolution: {integrity: sha512-nsLsCSa23LnFUyod+n8oAXYvcU/Dtu4VytfdIluWGKlOHu+HqlxKRt5hnRL587Kk2umHdiUOd7kejLf9RItkMQ==}
     peerDependencies:
       '@nestjs/common': ^12.0.0
       '@nestjs/core': ^12.0.0
@@ -1242,16 +1242,16 @@ packages:
       '@prisma/internals':
         optional: true
 
-  '@ghentcdh/crouton-core@0.2.0-rc.6':
-    resolution: {integrity: sha512-v3yFBqXoMMjYvTQ3liHFvKUN+lmrt9Yt8rVShQ6Pf1SR03Tw3yDvipRiTUhXxOvQ5UNbcRJCTq2Ldxba2buDwg==}
+  '@ghentcdh/crouton-core@0.2.0-rc.8':
+    resolution: {integrity: sha512-aZgX31akmL8LWRjnj9EkTkYEHjSJ5ZK2GGXr5HmyY6HaDc2mMBER72cgKfBvVirYiUKPdhWe+1/dY4/qJ2UG4w==}
     peerDependencies:
       '@jsonforms/core': ^3.0.0
       zod: ^4.0.0
 
-  '@ghentcdh/crouton-vue@0.2.0-rc.6':
-    resolution: {integrity: sha512-H+KvHLwD5zhT8QA3z5TbdDzUKpEUzgZvto0sHFMdn0k6ze6sngIP7NwrBHPTedE9S82lJCUnDS8GY7zaCYxfmQ==}
+  '@ghentcdh/crouton-vue@0.2.0-rc.8':
+    resolution: {integrity: sha512-Vja4mtxSA7/u7UUMR3gujvVSq7IUnfVE5WGL0p9YDdFrs/hcHle7SK9c9Pm6FoqtWzIQ0bTvffTchsHvkeDLRQ==}
     peerDependencies:
-      '@ghentcdh/crouton-core': 0.2.0-rc.6
+      '@ghentcdh/crouton-core': 0.2.0-rc.8
       '@jsonforms/core': '>=3.0.0'
       axios: '>=1.0.0'
       vee-validate: '>=5.0.0-beta.0'
@@ -1706,8 +1706,8 @@ packages:
       class-validator:
         optional: true
 
-  '@nestjs/passport@12.0.1':
-    resolution: {integrity: sha512-GJNuSMrh4QjouB3nlztNOreWvu1IigJzY3hOiVtiNfFE4XOlznsUXQk7WAq0XnsOUvHusjYF3//9of0gEzm/+Q==}
+  '@nestjs/passport@12.0.2':
+    resolution: {integrity: sha512-ukOGcJ5FUQRYx0EC57gaR72IYfXmBNUSRNJL5QH8RlRk3G41QhcXC6De3rGwJrGVrQodCI3aW4E2H953I06B0Q==}
     peerDependencies:
       '@nestjs/common': ^11.0.0 || ^12.0.0
       passport: ^0.5.0 || ^0.6.0 || ^0.7.0
@@ -2901,33 +2901,33 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tiptap/core@3.33.1':
-    resolution: {integrity: sha512-cWSLHe0Bp44SqEsNMpfSpJeeWenG9/g4pAMRjcEpm0IZN9cmY5fq7LEYZCpjBbVqpzjaT1q7HnkvbBOPTdhbrQ==}
+  '@tiptap/core@3.35.1':
+    resolution: {integrity: sha512-pxyFhv/CesM+Flo8Tz9Ppv5pdOiwfmeDYMVd8JYvEF2zycrA1B7geu4BgFU06Ok+3aQH8g1SmE0mjrS9G9jjaQ==}
     peerDependencies:
-      '@tiptap/pm': 3.33.1
+      '@tiptap/pm': 3.35.1
 
-  '@tiptap/extension-bubble-menu@3.33.1':
-    resolution: {integrity: sha512-IyuwM1VykdONZghG6wsEKPhkr3FZcOeTEnxbaVme1ohhV6TyTx9ARE1U3Vcbx5DqcF0udhDo0FdKu0E1tdrjYw==}
+  '@tiptap/extension-bubble-menu@3.35.1':
+    resolution: {integrity: sha512-guiyoQFDCWKs/MjNqp9aD6XP9+viRjzPVgKSWdl1yE0Oe95JLBGwrEEE55ee1pYl2MwevQVx2hn3oadgkJOF4Q==}
     peerDependencies:
-      '@tiptap/core': 3.33.1
-      '@tiptap/pm': 3.33.1
+      '@tiptap/core': 3.35.1
+      '@tiptap/pm': 3.35.1
 
-  '@tiptap/extension-floating-menu@3.33.1':
-    resolution: {integrity: sha512-3eFVYmuEXX8rl+SrACkXnpzoxZNaKpwLgK9wufVh0C4KJ1DqkeHZBV2ayc9ixSN08OM3QJ11IDhwyPcWoQ5vuA==}
-    peerDependencies:
-      '@floating-ui/dom': ^1.0.0
-      '@tiptap/core': 3.33.1
-      '@tiptap/pm': 3.33.1
-
-  '@tiptap/pm@3.33.1':
-    resolution: {integrity: sha512-b1sqPaqkQe6/Ln0bx18KT9fF5NV01DeN/kQuy26JbPiQ0pRXLELfrPOG3FdSx0iyV2Xyhz9IQA4VuP4yNOaRqQ==}
-
-  '@tiptap/vue-3@3.33.1':
-    resolution: {integrity: sha512-ciab2k+4DgTQYsplNJmNyjMtfeS28DPv5qS4WNrJhWYXSf6w1s+BEoMnYE6Ylf73tEqGJgZnX/ia+tLMS6NDzQ==}
+  '@tiptap/extension-floating-menu@3.35.1':
+    resolution: {integrity: sha512-AO5QWD6HaYysGd6FYIugwSckqCcNUw0tnVkYyjeHkyGDkUMGcgvsQMuh9JvfwP3TBGGIsPikmrBMtGAG0PXQwA==}
     peerDependencies:
       '@floating-ui/dom': ^1.0.0
-      '@tiptap/core': 3.33.1
-      '@tiptap/pm': 3.33.1
+      '@tiptap/core': 3.35.1
+      '@tiptap/pm': 3.35.1
+
+  '@tiptap/pm@3.35.1':
+    resolution: {integrity: sha512-Lq5d1Crd8iYBcMLOO0JO6EXMmL6cpJ56S+peh0W6zlbnma4zrv5It/itgGReg/pt+lv07OaKchyvT/9XReYBhg==}
+
+  '@tiptap/vue-3@3.35.1':
+    resolution: {integrity: sha512-y9hH98ZQUC9t2ECpUx/kX+hzTXoU+4iphc/SLczJJ0ymiuXY6WdXkYP7RwxG7ilgHMhYEbK5ijchfoqHSTmIBQ==}
+    peerDependencies:
+      '@floating-ui/dom': ^1.0.0
+      '@tiptap/core': 3.35.1
+      '@tiptap/pm': 3.35.1
       vue: ^3.0.0
 
   '@tokenizer/inflate@0.6.0':
@@ -4240,9 +4240,6 @@ packages:
   css-what@6.2.2:
     resolution: {integrity: sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==}
     engines: {node: '>= 6'}
-
-  csstype@3.2.3:
-    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
@@ -7919,11 +7916,11 @@ snapshots:
       memoizee: 0.4.17
       tokenizr: 2.2.1
 
-  '@ghentcdh/crouton-api@0.2.0-rc.6(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)':
+  '@ghentcdh/crouton-api@0.2.0-rc.8(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)':
     dependencies:
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@nestjs/passport': 12.0.1(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(passport@0.7.0)
+      '@nestjs/passport': 12.0.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(passport@0.7.0)
       '@nestjs/swagger': 12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3)
       '@prisma/client': 7.10.1(typescript@6.0.3)
       passport: 0.7.0
@@ -7933,16 +7930,16 @@ snapshots:
       passport-openidconnect: 0.1.2
       zod: 4.6.7
 
-  '@ghentcdh/crouton-core@0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)':
+  '@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)':
     dependencies:
       '@jsonforms/core': 3.8.0
       zod: 4.6.7
 
-  '@ghentcdh/crouton-vue@0.2.0-rc.6(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
+  '@ghentcdh/crouton-vue@0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
     dependencies:
-      '@ghentcdh/crouton-core': 0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)
+      '@ghentcdh/crouton-core': 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@jsonforms/core': 3.8.0
-      '@tiptap/vue-3': 3.33.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(vue@3.5.46(typescript@6.0.3))
+      '@tiptap/vue-3': 3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@6.0.3))
       axios: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       lodash-es: 4.18.1
       oidc-client-ts: 3.5.0
@@ -7955,11 +7952,11 @@ snapshots:
       - '@tiptap/core'
       - '@tiptap/pm'
 
-  '@ghentcdh/crouton-vue@0.2.0-rc.6(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
+  '@ghentcdh/crouton-vue@0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
     dependencies:
-      '@ghentcdh/crouton-core': 0.2.0-rc.6(@jsonforms/core@3.8.0)(zod@4.6.7)
+      '@ghentcdh/crouton-core': 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@jsonforms/core': 3.8.0
-      '@tiptap/vue-3': 3.33.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(vue@3.5.46(typescript@6.0.3))
+      '@tiptap/vue-3': 3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@6.0.3))
       axios: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       lodash-es: 4.18.1
       oidc-client-ts: 3.5.0
@@ -8330,7 +8327,7 @@ snapshots:
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       reflect-metadata: 0.2.2
 
-  '@nestjs/passport@12.0.1(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(passport@0.7.0)':
+  '@nestjs/passport@12.0.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(passport@0.7.0)':
     dependencies:
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       passport: 0.7.0
@@ -9184,25 +9181,25 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1)
 
-  '@tiptap/core@3.33.1(@tiptap/pm@3.33.1)':
+  '@tiptap/core@3.35.1(@tiptap/pm@3.35.1)':
     dependencies:
-      '@tiptap/pm': 3.33.1
+      '@tiptap/pm': 3.35.1
 
-  '@tiptap/extension-bubble-menu@3.33.1(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)':
-    dependencies:
-      '@floating-ui/dom': 1.8.0
-      '@tiptap/core': 3.33.1(@tiptap/pm@3.33.1)
-      '@tiptap/pm': 3.33.1
-    optional: true
-
-  '@tiptap/extension-floating-menu@3.33.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)':
+  '@tiptap/extension-bubble-menu@3.35.1(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)':
     dependencies:
       '@floating-ui/dom': 1.8.0
-      '@tiptap/core': 3.33.1(@tiptap/pm@3.33.1)
-      '@tiptap/pm': 3.33.1
+      '@tiptap/core': 3.35.1(@tiptap/pm@3.35.1)
+      '@tiptap/pm': 3.35.1
     optional: true
 
-  '@tiptap/pm@3.33.1':
+  '@tiptap/extension-floating-menu@3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)':
+    dependencies:
+      '@floating-ui/dom': 1.8.0
+      '@tiptap/core': 3.35.1(@tiptap/pm@3.35.1)
+      '@tiptap/pm': 3.35.1
+    optional: true
+
+  '@tiptap/pm@3.35.1':
     dependencies:
       prosemirror-changeset: 2.4.6
       prosemirror-commands: 1.7.2
@@ -9218,15 +9215,15 @@ snapshots:
       prosemirror-transform: 1.12.5
       prosemirror-view: 1.42.9
 
-  '@tiptap/vue-3@3.33.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)(vue@3.5.46(typescript@6.0.3))':
+  '@tiptap/vue-3@3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@floating-ui/dom': 1.8.0
-      '@tiptap/core': 3.33.1(@tiptap/pm@3.33.1)
-      '@tiptap/pm': 3.33.1
+      '@tiptap/core': 3.35.1(@tiptap/pm@3.35.1)
+      '@tiptap/pm': 3.35.1
       vue: 3.5.46(typescript@6.0.3)
     optionalDependencies:
-      '@tiptap/extension-bubble-menu': 3.33.1(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)
-      '@tiptap/extension-floating-menu': 3.33.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.33.1(@tiptap/pm@3.33.1))(@tiptap/pm@3.33.1)
+      '@tiptap/extension-bubble-menu': 3.35.1(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)
+      '@tiptap/extension-floating-menu': 3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)
 
   '@tokenizer/inflate@0.6.0(supports-color@8.1.1)':
     dependencies:
@@ -9879,7 +9876,7 @@ snapshots:
       '@vue/reactivity': 3.5.45
       '@vue/runtime-core': 3.5.45
       '@vue/shared': 3.5.45
-      csstype: 3.2.3
+      csstype: 3.2.4
     optional: true
 
   '@vue/runtime-dom@3.5.46':
@@ -10933,9 +10930,6 @@ snapshots:
       nth-check: 2.1.1
 
   css-what@6.2.2: {}
-
-  csstype@3.2.3:
-    optional: true
 
   csstype@3.2.4: {}
 
@@ -12961,7 +12955,7 @@ snapshots:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.10
-      source-map-js: 1.2.2
+      source-map-js: 1.2.4
     optionalDependencies:
       '@parcel/watcher': 2.6.0
     optional: true
