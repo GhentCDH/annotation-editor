@@ -8,6 +8,7 @@
       <CroutonForm
         v-if="definition"
         layout="rows"
+        :class="{ 'flex-1 min-h-0 flex flex-col': inline }"
         :data="metadata"
         :views="views"
         :format-before-save="formatBeforeSave"

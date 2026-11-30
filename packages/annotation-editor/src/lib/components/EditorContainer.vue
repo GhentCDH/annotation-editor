@@ -2,9 +2,9 @@
   <div
     v-if="inline"
     data-testid="editor-container-inline"
-    class="bg-base-100"
+    class="bg-base-100 flex-1 min-h-0 flex flex-col"
   >
-    <div class="flex flex-col p-2 gap-2">
+    <div class="flex flex-col p-2 gap-2 flex-1 min-h-0 overflow-y-auto">
       <div class="flex items-center justify-between gap-2">
         <h3 class="card-title text-base">
           {{ title }}
