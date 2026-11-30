@@ -49,6 +49,7 @@ export default defineConfig(() => ({
     rolldownOptions: {
       external: [
         '@ghentcdh/annotated-text',
+        '@ghentcdh/crouton-core',
         '@ghentcdh/crouton-vue',
         '@ghentcdh/w3c-utils',
         'vue',
