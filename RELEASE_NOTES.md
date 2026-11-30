@@ -1,3 +1,27 @@
+## 0.1.1-rc.1 (2026-11-30)
+
+### 🚀 Features
+
+- **annotation-editor:** render editor in right drawer ([#65](https://github.com/GhentCDH/annotation-editor/pull/65))
+- **annotation-editor:** resizable right sidebar, initial 1/3 width ([#68](https://github.com/GhentCDH/annotation-editor/pull/68))
+- **annotation-vue:** show error state in SmartAnnotationEditor on backend failures ([#54](https://github.com/GhentCDH/annotation-editor/pull/54))
+- **annotation-vue:** align status page layout with crouton ([#59](https://github.com/GhentCDH/annotation-editor/pull/59))
+
+### 🩹 Fixes
+
+- **annotation-editor:** unwrap reactive inputs before cloning metadata ([#66](https://github.com/GhentCDH/annotation-editor/pull/66))
+- **annotation-editor:** keep drawer form buttons visible, scroll fields ([#70](https://github.com/GhentCDH/annotation-editor/pull/70))
+- **build:** externalize crouton-core in core and editor bundles ([#69](https://github.com/GhentCDH/annotation-editor/pull/69))
+
+### 🏡 Refactor
+
+- drop duplication and unused deps ([#61](https://github.com/GhentCDH/annotation-editor/pull/61))
+- consistent naming and component conventions ([#63](https://github.com/GhentCDH/annotation-editor/pull/63))
+
+### ❤️ Thank You
+
+- Bo Vandersteene @bovandersteene
+
 ## 0.1.1-rc.0 (2026-11-19)
 
 ### 🩹 Fixes
