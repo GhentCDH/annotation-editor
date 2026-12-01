@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)
       axios:
         specifier: ^1.21.1
         version: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -189,8 +189,8 @@ importers:
         specifier: workspace:*
         version: link:packages/annotation-ui
       '@ghentcdh/crouton-vue':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -318,11 +318,11 @@ importers:
         specifier: ^1.3.1
         version: 1.3.1
       '@ghentcdh/crouton-api':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -343,8 +343,8 @@ importers:
         specifier: ^1.3.1
         version: 1.3.1
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -379,11 +379,11 @@ importers:
         specifier: workspace:*
         version: link:../annotation-ui
       '@ghentcdh/crouton-core':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@ghentcdh/crouton-vue':
-        specifier: 0.2.0-rc.8
-        version: 0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
+        specifier: 0.2.0
+        version: 0.2.0(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)
       '@ghentcdh/w3c-utils':
         specifier: ^1.3.1
         version: 1.3.1
@@ -1229,8 +1229,8 @@ packages:
   '@ghentcdh/annotated-text@1.3.1':
     resolution: {integrity: sha512-RBPcu46TCg1wSkM77NyLzOIbaktwGHVfvQNaCF9xAIraDUUJtWnP1GmgopLmXSpEitZP0tqSCz+dWxwaLIACWg==}
 
-  '@ghentcdh/crouton-api@0.2.0-rc.8':
-    resolution: {integrity: sha512-nsLsCSa23LnFUyod+n8oAXYvcU/Dtu4VytfdIluWGKlOHu+HqlxKRt5hnRL587Kk2umHdiUOd7kejLf9RItkMQ==}
+  '@ghentcdh/crouton-api@0.2.0':
+    resolution: {integrity: sha512-w36RWXoKGgtLGvpfrKPJt0WGLaTrvxGBoSWuNOVeKuMwkGe6ktT4jWCrPleoAB7W4DDTInxestic4vnU0sW+ng==}
     peerDependencies:
       '@nestjs/common': ^12.0.0
       '@nestjs/core': ^12.0.0
@@ -1242,16 +1242,16 @@ packages:
       '@prisma/internals':
         optional: true
 
-  '@ghentcdh/crouton-core@0.2.0-rc.8':
-    resolution: {integrity: sha512-aZgX31akmL8LWRjnj9EkTkYEHjSJ5ZK2GGXr5HmyY6HaDc2mMBER72cgKfBvVirYiUKPdhWe+1/dY4/qJ2UG4w==}
+  '@ghentcdh/crouton-core@0.2.0':
+    resolution: {integrity: sha512-a0ZPsdfHsh+aEB9FP5LrHU4fqUDIIrrjA7Xcp7utq5Uuk0Yf1tcbjfgCm4kx1mAA4sXOTts9vl2+qY1FECszlw==}
     peerDependencies:
       '@jsonforms/core': ^3.0.0
       zod: ^4.0.0
 
-  '@ghentcdh/crouton-vue@0.2.0-rc.8':
-    resolution: {integrity: sha512-Vja4mtxSA7/u7UUMR3gujvVSq7IUnfVE5WGL0p9YDdFrs/hcHle7SK9c9Pm6FoqtWzIQ0bTvffTchsHvkeDLRQ==}
+  '@ghentcdh/crouton-vue@0.2.0':
+    resolution: {integrity: sha512-WzqiAVl1it7G/qbsKN8v0O1v+kNK6vSJGld9jUAOjtym8PjaPjWqNDVtFoLd/ngT+aJCheNurrMESXSApIRbpg==}
     peerDependencies:
-      '@ghentcdh/crouton-core': 0.2.0-rc.8
+      '@ghentcdh/crouton-core': 0.2.0
       '@jsonforms/core': '>=3.0.0'
       axios: '>=1.0.0'
       vee-validate: '>=5.0.0-beta.0'
@@ -7916,7 +7916,7 @@ snapshots:
       memoizee: 0.4.17
       tokenizr: 2.2.1
 
-  '@ghentcdh/crouton-api@0.2.0-rc.8(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)':
+  '@ghentcdh/crouton-api@0.2.0(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/swagger@12.1.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(typescript@6.0.3))(@prisma/client@7.10.1(typescript@6.0.3))(zod@4.6.7)':
     dependencies:
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 12.4.2(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
@@ -7930,14 +7930,14 @@ snapshots:
       passport-openidconnect: 0.1.2
       zod: 4.6.7
 
-  '@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)':
+  '@ghentcdh/crouton-core@0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)':
     dependencies:
       '@jsonforms/core': 3.8.0
       zod: 4.6.7
 
-  '@ghentcdh/crouton-vue@0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
+  '@ghentcdh/crouton-vue@0.2.0(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(esbuild@0.25.12)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.25.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.1)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
     dependencies:
-      '@ghentcdh/crouton-core': 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
+      '@ghentcdh/crouton-core': 0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@jsonforms/core': 3.8.0
       '@tiptap/vue-3': 3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@6.0.3))
       axios: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -7952,9 +7952,9 @@ snapshots:
       - '@tiptap/core'
       - '@tiptap/pm'
 
-  '@ghentcdh/crouton-vue@0.2.0-rc.8(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
+  '@ghentcdh/crouton-vue@0.2.0(@floating-ui/dom@1.8.0)(@ghentcdh/crouton-core@0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7))(@jsonforms/core@3.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(vee-validate@5.0.0-beta.0(vue@3.5.46(typescript@6.0.3)))(vue-router@5.5.3(@vue/compiler-sfc@3.5.45)(rolldown@1.2.18)(rollup@4.68.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(zod@4.6.7)':
     dependencies:
-      '@ghentcdh/crouton-core': 0.2.0-rc.8(@jsonforms/core@3.8.0)(zod@4.6.7)
+      '@ghentcdh/crouton-core': 0.2.0(@jsonforms/core@3.8.0)(zod@4.6.7)
       '@jsonforms/core': 3.8.0
       '@tiptap/vue-3': 3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.5.46(typescript@6.0.3))
       axios: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)

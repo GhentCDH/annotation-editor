@@ -15,9 +15,4 @@ dedupeInjectedDeps: false
 onlyBuiltDependencies:
   - better-sqlite3
 minimumReleaseAgeExclude:
-  - '@ghentcdh/crouton-api'
-  - '@ghentcdh/crouton-core'
-  - '@ghentcdh/crouton-vue'
-  - '@ghentcdh/create-crouton'
-  - '@ghentcdh/annotated-text'
-  - '@ghentcdh/w3c-utils'
+  - '@ghentcdh/*'
