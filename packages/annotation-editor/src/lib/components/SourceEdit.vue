@@ -1,14 +1,17 @@
 <template>
+  <!-- No overflow wrapper: it would trap the sticky zoom toolbar of annotated-text -->
+  <!-- pb-20: keep the last line free from the add button -->
+  <div
+    :id="textUuid"
+    ref="mainEl"
+    :class="{ 'pb-20': !editorState.readonly }"
+    :dir="source.content.textDirection"
+  />
+  <!-- After the text: sticky bottom only works at the end of the scrolled content -->
   <SourceNavbar
     v-if="!editorState.readonly"
     v-bind="properties"
     @create-annotation="createAnnotation"
-  />
-  <!-- No overflow wrapper: it would trap the sticky zoom toolbar of annotated-text -->
-  <div
-    :id="textUuid"
-    ref="mainEl"
-    :dir="source.content.textDirection"
   />
 </template>
 <script lang="ts" setup>
