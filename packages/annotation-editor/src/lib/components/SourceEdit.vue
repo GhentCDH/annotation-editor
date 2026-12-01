@@ -4,13 +4,12 @@
     v-bind="properties"
     @create-annotation="createAnnotation"
   />
-  <div class="overflow-y-auto flex-1 min-h-0">
-    <div
-      :id="textUuid"
-      ref="mainEl"
-      :dir="source.content.textDirection"
-    />
-  </div>
+  <!-- No overflow wrapper: it would trap the sticky zoom toolbar of annotated-text -->
+  <div
+    :id="textUuid"
+    ref="mainEl"
+    :dir="source.content.textDirection"
+  />
 </template>
 <script lang="ts" setup>
 import { computed, nextTick, onMounted, onUnmounted, ref, useId, watch } from 'vue';
