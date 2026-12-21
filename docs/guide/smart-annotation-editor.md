@@ -128,6 +128,14 @@ inside an app with `vue-router` installed (also when `watchQueryParams` is `fals
 dependency of `@ghentcdh/annotation-vue`, so install it yourself.
 :::
 
+## Annotation type filter
+
+The left drawer lists the annotation types with a checkbox each. Only annotations of ticked types are shown, and the
+editor starts with **none** ticked, so no annotations are shown until the user picks types (or clicks **All**).
+
+A deep link (`?annotationId=…`, with `watchQueryParams`) ticks the linked annotation's type once it has loaded, so the
+annotation is shown and selected.
+
 ## Events
 
 | Event                  | Payload               | Description                                                                                  |
