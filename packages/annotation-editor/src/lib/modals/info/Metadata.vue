@@ -21,7 +21,10 @@ const views = computed(
   (): Record<string, ViewConfig> =>
     (properties.definition?.schemas ?? {}) as Record<string, ViewConfig>,
 );
-const elements = views.value?.['view']?.['ui']?.['elements'] as
-  unknown[] | undefined;
-const show = computed(() => (elements?.length ?? 0) > 0);
+const show = computed(() => {
+  const elements = views.value['view']?.['ui']?.['elements'] as
+    | unknown[]
+    | undefined;
+  return (elements?.length ?? 0) > 0;
+});
 </script>
