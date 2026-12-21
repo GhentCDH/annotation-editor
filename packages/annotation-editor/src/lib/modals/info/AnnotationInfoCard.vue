@@ -19,8 +19,10 @@
           @click="close"
         />
       </div>
+      <!-- key: CroutonForm reads its schema once and merges new data into old, so remount per annotation -->
       <Metadata
         v-if="annotationDef"
+        :key="metadataKey"
         :data="metadata"
         :definition="annotationDef"
       />
@@ -64,6 +66,10 @@ const annotationDef = computed(() =>
 );
 const purposeLabel = computed(() => annotationDef.value?.label);
 const metadata = computed(() => properties.annotation?.metadata);
+const metadataKey = computed(
+  () =>
+    `${properties.annotation.definitionUri}:${String(properties.annotation.id)}`,
+);
 
 // Outside-click handling (inlined from AnnotationInfoCardBase)
 const cardRef = ref<HTMLElement>();
