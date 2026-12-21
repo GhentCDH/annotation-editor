@@ -123,6 +123,17 @@ onMounted(() => {
   if (action) selectedAnnotationAction.value = action as string;
 });
 
+// The filter starts empty: once the deep-linked annotation has loaded, select
+// its type so the editor can find and show it. Only once, so unticking it later sticks.
+const stopRevealDeepLink = watch(
+  [selectedAnnotationId, () => store.annotations],
+  ([annotationId]) => {
+    if (annotationId && store.revealAnnotation(annotationId)) {
+      stopRevealDeepLink();
+    }
+  },
+);
+
 watch(
   () => props.sourceUris,
   () => {
