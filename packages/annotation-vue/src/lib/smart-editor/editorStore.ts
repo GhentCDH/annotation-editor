@@ -127,10 +127,24 @@ const createEditState = <ANNOTATION extends BaseAnnotation>(
     loadSources();
   };
 
-  const filteredAnnotations = computed(() => {
-    if (selectedAnnotationTypes.value?.length === 0)
-      return annotations.value.map((a) => a);
+  /** Select the type of a loaded annotation so it is shown, e.g. for a deep link. */
+  const revealAnnotation = (annotationId: string) => {
+    const annotation = annotations.value.find(
+      (a) => String(a.id) === annotationId,
+    );
+    if (!annotation) return false;
 
+    if (!selectedAnnotationTypes.value.includes(annotation.definitionUri)) {
+      selectedAnnotationTypes.value = [
+        ...selectedAnnotationTypes.value,
+        annotation.definitionUri,
+      ];
+    }
+    return true;
+  };
+
+  // No types selected shows no annotations.
+  const filteredAnnotations = computed(() => {
     const grouped = annotationsGroupedByPurpose.value;
     return selectedAnnotationTypes.value
       .flatMap((t) => grouped[t] ?? [])
@@ -148,6 +162,7 @@ const createEditState = <ANNOTATION extends BaseAnnotation>(
     filteredAnnotations,
     sources,
     selectedAnnotationTypes,
+    revealAnnotation,
     annotationsGroupedByPurpose,
     reload,
     reloadAll,
